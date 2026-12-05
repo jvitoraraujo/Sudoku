@@ -47,8 +47,7 @@ A função `formatar_tabuleiro(tabuleiro)` devolve a representação textual do 
 ├── sudoku.py          # modelagem, solver e saída
 ├── requirements.txt   # dependências
 ├── CHANGELOG.md       # registro de alterações
-├── LICENSE            # licença MIT
-└── assets/chaos/      # capa do repositório
+└── LICENSE            # licença MIT
 ```
 
 ## 4. Instalação e Execução

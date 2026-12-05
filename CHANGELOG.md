@@ -2,6 +2,17 @@
 
 Uma entrada por versão, da mais recente para a mais antiga. Commits seguem o Conventional Commits 1.0.0.
 
+## [1.2.0] — 2026-12-05
+
+### Núcleo
+- Remoção do diretório `assets/` com a capa e os tokens visuais (`chore`).
+
+### Fluxos
+- Nenhum.
+
+### Correções
+- Estrutura de diretórios do `README.md` atualizada, sem a referência a `assets/chaos/` (`docs`).
+
 ## [1.1.0] — 2026-12-05
 
 ### Núcleo
