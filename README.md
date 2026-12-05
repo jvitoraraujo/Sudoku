@@ -53,7 +53,7 @@ A função `formatar_tabuleiro(tabuleiro)` devolve a representação textual do 
 ## 4. Instalação e Execução
 
 ```bash
-git clone https://github.com/<usuario>/Sudoku.git
+git clone https://github.com/jvitoraraujo/Sudoku.git
 cd Sudoku
 python -m venv .venv
 source .venv/bin/activate   # no Windows: .venv\Scripts\activate
