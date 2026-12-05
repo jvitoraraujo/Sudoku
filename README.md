@@ -14,7 +14,7 @@
 
 Este projeto apresenta uma modelagem do sudoku 9x9 como um problema de satisfatibilidade booleana. As regras do jogo são codificadas em uma fórmula na Forma Normal Conjuntiva (CNF), e um SAT solver determina uma atribuição de valores que a satisfaz. Toda atribuição satisfatória corresponde a uma solução válida do tabuleiro.
 
-O trabalho foi desenvolvido para a disciplina Lógica para Computação (Prof. Alexandre Arruda). O tabuleiro de entrada é o fornecido no enunciado da atividade. Para resolver outro sudoku, basta alterar a matriz `SUDOKU` em `sudoku.py`, representando as células vazias por `0`.
+O trabalho foi desenvolvido para a disciplina Lógica para Computação (Prof. Alexandre Arruda). O tabuleiro de entrada é o fornecido no enunciado da atividade. Para resolver outro sudoku, basta alterar a matriz `SUDOKU` em `sudoku.py`, representando as células vazias por `0`. O tabuleiro deve ter 9 linhas com 9 valores inteiros de 0 a 9; entradas fora desse formato geram um `ValueError` antes da montagem das cláusulas.
 
 ## 2. Modelagem
 
@@ -39,6 +39,8 @@ Se a fórmula resultante for satisfatível, o modelo retornado pelo solver é de
 | `sudoku.py` | Python 3 | Geração da CNF, chamada ao solver e apresentação da solução |
 | Glucose3 | python-sat | SAT solver utilizado para decidir a satisfatibilidade da fórmula |
 | `requirements.txt` | pip | Declaração das dependências |
+
+A função `formatar_tabuleiro(tabuleiro)` devolve a representação textual do tabuleiro. A função `mostrar(tabuleiro)` imprime essa representação no terminal.
 
 ```text
 .
