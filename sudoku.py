@@ -1,13 +1,8 @@
 """
 Sudoku com SAT solver
 Lógica para Computação - Prof. Alexandre Arruda
+Alunos:  João Vitor de Araújo Rocha e Yara Paula Pereira Mendonca.
 
-A ideia: transformar as regras do sudoku em uma fórmula lógica (CNF)
-e deixar o solver descobrir os números.
-
-Para cada célula (linha, coluna) e cada valor de 1 a 9 existe uma
-variável booleana:  "a célula (l, c) tem o valor v".
-São 9 * 9 * 9 = 729 variáveis.
 """
 from itertools import combinations
 from pysat.solvers import Glucose3
