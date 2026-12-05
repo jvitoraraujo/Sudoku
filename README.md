@@ -56,7 +56,8 @@ A função `formatar_tabuleiro(tabuleiro)` devolve a representação textual do 
 git clone https://github.com/jvitoraraujo/Sudoku.git
 cd Sudoku
 python -m venv .venv
-source .venv/bin/activate   # no Windows: .venv\Scripts\activate
+source .venv/bin/activate
+# no Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python sudoku.py
 ```
